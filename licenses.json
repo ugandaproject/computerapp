@@ -5002,6 +5002,21 @@
       "lastActive": "2026-08-18T08:49:40.878Z",
       "sessionToken": "sess_qrryrap4vzo",
       "ipAddress": "client-side"
+    },
+    {
+      "id": "UG777731194450",
+      "name": "Rawnaq",
+      "phone": "+256768846106",
+      "paid": false,
+      "regDate": "2026-10-01T08:19:37.731Z",
+      "expiryDate": "2026-10-02T08:19:37.731Z",
+      "subscriptionDays": 1,
+      "active": true,
+      "deviceId": "WEB-01AD-2496",
+      "registeredFrom": "https://localhost/index.html",
+      "lastActive": "2026-10-01T08:19:37.731Z",
+      "sessionToken": "sess_9tsvh3fmxsd",
+      "ipAddress": "client-side"
     }
   ]
 }
