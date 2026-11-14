@@ -5017,6 +5017,21 @@
       "lastActive": "2026-10-01T08:19:37.731Z",
       "sessionToken": "sess_9tsvh3fmxsd",
       "ipAddress": "client-side"
+    },
+    {
+      "id": "UG709896674110",
+      "name": "GufoonmanagerSaifali",
+      "phone": "+256789125167",
+      "paid": false,
+      "regDate": "2026-11-14T09:31:49.896Z",
+      "expiryDate": "2026-11-15T09:31:49.896Z",
+      "subscriptionDays": 1,
+      "active": true,
+      "deviceId": "WEB-0F6B-084A",
+      "registeredFrom": "https://localhost/index.html",
+      "lastActive": "2026-11-14T09:31:49.896Z",
+      "sessionToken": "sess_wlzcplpo73e",
+      "ipAddress": "client-side"
     }
   ]
 }
