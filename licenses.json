@@ -5032,6 +5032,21 @@
       "lastActive": "2026-11-14T09:31:49.896Z",
       "sessionToken": "sess_wlzcplpo73e",
       "ipAddress": "client-side"
+    },
+    {
+      "id": "UG710955200492",
+      "name": "saad mohammed",
+      "phone": "+256727659399",
+      "paid": false,
+      "regDate": "2026-12-03T14:05:10.956Z",
+      "expiryDate": "2026-12-04T14:05:10.956Z",
+      "subscriptionDays": 1,
+      "active": true,
+      "deviceId": "WEB-05B9-0AE3",
+      "registeredFrom": "https://localhost/index.html",
+      "lastActive": "2026-12-03T14:05:10.956Z",
+      "sessionToken": "sess_p88xoe4xo1k",
+      "ipAddress": "client-side"
     }
   ]
 }
