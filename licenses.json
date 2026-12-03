@@ -5047,6 +5047,21 @@
       "lastActive": "2026-12-03T14:05:10.956Z",
       "sessionToken": "sess_p88xoe4xo1k",
       "ipAddress": "client-side"
+    },
+    {
+      "id": "UG874123271269",
+      "name": "Nipras",
+      "phone": "+256790490399",
+      "paid": false,
+      "regDate": "2026-12-03T14:07:54.125Z",
+      "expiryDate": "2026-12-04T14:07:54.125Z",
+      "subscriptionDays": 1,
+      "active": true,
+      "deviceId": "WEB-1611-21FD",
+      "registeredFrom": "https://localhost/index.html",
+      "lastActive": "2026-12-03T14:07:54.125Z",
+      "sessionToken": "sess_ylbrjizfrtk",
+      "ipAddress": "client-side"
     }
   ]
 }
